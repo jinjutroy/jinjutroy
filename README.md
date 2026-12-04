@@ -15,7 +15,7 @@ I build interfaces that make complex things feel clear: structure, interaction, 
 
 ### [The Yen Line 3D](https://github.com/jinjutroy/cyrus-portfolio) <sub>· INTERACTIVE 3D PORTFOLIO</sub>
 
-My career as a small 3D island you can ride: a metro line runs from my hometown, through my junior years and Gameloft, to Knorex, and on to the airport, where the next stop is your team. Built with Vite and three.js, with a recruiter quick view, day, sunset and night skies, and pre-rendered content for search engines and AI assistants.
+My career as a small 3D island you can ride: a metro line runs from my hometown, through my junior years and Gameloft, to Knorex, and on to the airport, where the next stop is your team. Built with Vite and three.js, with a one-screen recruiter quick view, project details, day, sunset and night skies, and pre-rendered content for search engines and AI assistants.
 
 <a href="https://jinjutroy.github.io/cyrus-portfolio/"><img src="./assets/yen-line-3d.jpg" alt="The Yen Line 3D: a metro train at the hometown station on a small 3D island" width="100%" /></a>
 
