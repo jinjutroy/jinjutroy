@@ -1,15 +1,9 @@
-<img src="./assets/profile-banner.svg" alt="Bùi Ngọc Yên — Frontend Engineer. A visual study of thoughtful interface design." width="100%" />
+<img src="./assets/profile-banner.svg" alt="Bùi Ngọc Yên, Frontend Engineer: a metro line from Hometown through Junior years, Gameloft and Knorex to Your team, and a validated ticket." width="100%" />
 
 <div align="center">
 
-<sub>FRONTEND ENGINEERING&nbsp; / &nbsp;INTERFACE CRAFT&nbsp; / &nbsp;BUILT WITH INTENT</sub>
-
-# Bùi Ngọc Yên
-
-### Frontend Engineer
-
-I build interfaces that make complex things feel clear.<br />
-My focus is the whole experience: structure, interaction, accessibility, and the details that hold up in everyday use.
+5 years of ReactJS, NextJS and TypeScript, from marketing sites for global game titles at Gameloft to AI-assisted ad tech at Knorex.<br />
+I build interfaces that make complex things feel clear: structure, interaction, accessibility, and the details that hold up in everyday use.
 
 [Ride The Yen Line 3D](https://claude.ai/artifact/6uTnWPkrBMJWGE3feE3KXK) &nbsp;·&nbsp; [Browse repositories](https://github.com/jinjutroy?tab=repositories)
 
