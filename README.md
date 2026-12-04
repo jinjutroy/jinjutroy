@@ -5,7 +5,7 @@
 5 years of ReactJS, NextJS and TypeScript, from marketing sites for global game titles at Gameloft to AI-assisted ad tech at Knorex.<br />
 I build interfaces that make complex things feel clear: structure, interaction, accessibility, and the details that hold up in everyday use.
 
-[Ride The Yen Line 3D](https://claude.ai/artifact/6uTnWPkrBMJWGE3feE3KXK) &nbsp;·&nbsp; [Browse repositories](https://github.com/jinjutroy?tab=repositories)
+[Ride The Yen Line 3D](https://jinjutroy.github.io/cyrus-portfolio/) &nbsp;·&nbsp; [Browse repositories](https://github.com/jinjutroy?tab=repositories)
 
 </div>
 
@@ -17,9 +17,9 @@ I build interfaces that make complex things feel clear: structure, interaction, 
 
 My career as a small 3D island you can ride: a metro line runs from my hometown, through my junior years and Gameloft, to Knorex, and on to the airport, where the next stop is your team. Built with Vite and three.js, with a recruiter quick view, day, sunset and night skies, and pre-rendered content for search engines and AI assistants.
 
-<a href="https://claude.ai/artifact/6uTnWPkrBMJWGE3feE3KXK"><img src="./assets/yen-line-3d.jpg" alt="The Yen Line 3D: a metro train at the hometown station on a small 3D island" width="100%" /></a>
+<a href="https://jinjutroy.github.io/cyrus-portfolio/"><img src="./assets/yen-line-3d.jpg" alt="The Yen Line 3D: a metro train at the hometown station on a small 3D island" width="100%" /></a>
 
-**Experience:** [Ride the line ↗](https://claude.ai/artifact/6uTnWPkrBMJWGE3feE3KXK) &nbsp; **Implementation:** [Source code ↗](https://github.com/jinjutroy/cyrus-portfolio)
+**Experience:** [Ride the line ↗](https://jinjutroy.github.io/cyrus-portfolio/) &nbsp; **Implementation:** [Source code ↗](https://github.com/jinjutroy/cyrus-portfolio)
 
 ---
 
